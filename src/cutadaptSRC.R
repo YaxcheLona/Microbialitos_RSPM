@@ -1,0 +1,1 @@
+cutadapt -m 200 --pair-filter any --no-indels -g CCTACGGGNGGCWGCAG -G GACTACHVGGGTATCTAATCC -Z -j 80 -o results/02.cutadapt/S1MB2_R1_.fastq.gz -p results/02.cutadapt/S1MB2_R2_.fastq.gz S1MB2_L001_R1_001.fastq.gz S1MB2_L001_R2_001.fastq.gz

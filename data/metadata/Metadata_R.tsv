@@ -1,0 +1,17 @@
+id	ID	SampleID	DIke	Tipo de muestra	DÍA	Localidad	latitud	longitud	parametros	nombre_en_mapa
+S1MB1_S38_F_filt.fastq.gz	S1MB1_S38_F_filt.fastq.gz	S1MB1	S1MB	MICROBIALITO	"28/09/2023"	Dique Miguelito	 17°44'55.88"N	 91°14'51.05"O	S1aL, SibL	S1MB
+S1MB2_S48_F_filt.fastq.gz	S1MB2_S48_F_filt.fastq.gz	S1MB2	S1MB	MICROBIALITO	"28/09/2023"	Dique Miguelito	 17°44'55.88"N	 91°14'51.05"O	S1aL, SibL	S1MB
+S1MB4_S57_F_filt.fastq.gz	S1MB4_S57_F_filt.fastq.gz	S1MB4	S1MB	MICROBIALITO	"28/09/2023"	Dique Miguelito	 17°44'55.88"N	 91°14'51.05"O	S1aL, SibL	S1MB
+S1MB5_S65_F_filt.fastq.gz	S1MB5_S65_F_filt.fastq.gz	S1MB5	S1MB	MICROBIALITO	"28/09/2023"	Dique Miguelito	 17°44'55.88"N	 91°14'51.05"O	S1aL, SibL	S1MB
+S1MB6_S75_F_filt.fastq.gz	S1MB6_S75_F_filt.fastq.gz	S1MB6	S1MB	MICROBIALITO	"28/09/2023"	Dique Miguelito	 17°44'55.88"N	 91°14'51.05"O	S1aL, SibL	S1MB
+S4AMB_S1_F_filt.fastq.gz	S4AMB_S1_F_filt.fastq.gz	S4AMB	S4MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'5.88"N	 91°16'23.22"O	S4aL, S4bL	MB a
+S4BMB_S11_F_filt.fastq.gz	S4BMB_S11_F_filt.fastq.gz	S4BMB	S4MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'5.88"N	 91°16'23.22"O	S4aL, S4bL	MB a
+S4CMB_S21_F_filt.fastq.gz	S4CMB_S21_F_filt.fastq.gz	S4CMB	S4MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'5.88"N	 91°16'23.22"O	S4aL, S4bL	MB a
+S5AMB_S9_F_filt.fastq.gz	S5AMB_S9_F_filt.fastq.gz	S5AMB	S5MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'3.47"N	 91°16'23.24"O	S4aL, S4bL	MB b
+S5BMB_S19_F_filt.fastq.gz	S5BMB_S19_F_filt.fastq.gz	S5BMB	S5MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'3.47"N	 91°16'23.24"O	S4aL, S4bL	MB b
+S5CMB_S29_F_filt.fastq.gz	S5CMB_S29_F_filt.fastq.gz	S5CMB	S5MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'3.47"N	 91°16'23.24"O	S4aL, S4bL	MB b
+S6AMB_S39_F_filt.fastq.gz	S6AMB_S39_F_filt.fastq.gz	S6AMB	S6MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'6.67"N	 91°16'24.26"O	S4aL, S4bL	MB b
+S6BMB_S49_F_filt.fastq.gz	S6BMB_S49_F_filt.fastq.gz	S6BMB	S6MB	MICROBIALITO	"29/09/2023"	La Piedad	 17°45'6.67"N	 91°16'24.26"O	S4aL, S4bL	MB b
+Dique1_S76_F_filt.fastq.gz	Dique1_S76_F_filt.fastq.gz	Dique1	DiMB	MICROBIALITO	"29/09/2023"	Cascadas Reforma	Sin latitud	Sin Longitud	Sin parámetros	Sin posición en mapa
+Dique2_S66_F_filt.fastq.gz	Dique2_S66_F_filt.fastq.gz	Dique2	DiMB	MICROBIALITO	"29/09/2023"	Cascadas Reforma	Sin latitud	Sin Longitud	Sin parámetros	Sin posición en mapa
+SitioDique3_S58_F_filt.fastq.gz	SitioDique3_S58_F_filt.fastq.gz	SitioDique3	DiMB	MICROBIALITO	"29/09/2023"	Cascadas Reforma	Sin latitud	Sin Longitud	Sin parámetros	Sin posición en mapa
